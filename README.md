@@ -151,10 +151,12 @@ week's cutoff, every team's margin above it, and the chart and board from it.
   doesn't flatten everything else. The projection and the signed difference are
   printed next to the score, so the colour is never the only thing carrying it.
 
-Current through week 10.
+Current through week 13.
 
 | Week | Eliminated | Low score |
 |---|---|---|
-| 10 | Jeff Garcia's Door Step | 108.40 |
+| 11 | John Elway's Caddy | 100.71 |
+| 12 | Aqib Talib's Starboard | 137.58 |
+| 13 | McNabb's Camp Crush | 151.53 |
 
 <!-- This section and data.js are rewritten by update_tracker.py; edit that script, not these lines. -->
