@@ -339,3 +339,171 @@ Sleeper now reports different scores for weeks already on file. The recorded val
 | 9 | Frank Gore's Spike Coach | 167.83 | 117.13 | -50.70 |
 | 9 | TB12's Never Around | 129.26 | 97.85 | -31.41 |
 | 9 | George Pickens' Worms | 101.46 | 67.31 | -34.15 |
+
+## Checked 2026-12-11
+
+Sleeper now reports different scores for weeks already on file. The recorded values were kept.
+
+| Week | Team | Recorded | Sleeper now | Delta |
+|---|---|---|---|---|
+| 1 | Culpepper's Love Boat | 95.73 | 77.38 | -18.35 |
+| 1 | Jaxson Dart's ReachAround | 78.40 | 41.60 | -36.80 |
+| 1 | Ray Rice's elevator pitch | 91.76 | 77.16 | -14.60 |
+| 1 | Tom Brady's Ladies | 86.34 | 60.34 | -26.00 |
+| 1 | Jeff Garcia's Door Step | 88.56 | 76.16 | -12.40 |
+| 1 | Ladanians cousin | 69.66 | 44.76 | -24.90 |
+| 1 | McNabb's Camp Crush | 74.82 | 62.92 | -11.90 |
+| 1 | Baker's Wife's Husband | 98.86 | 71.06 | -27.80 |
+| 1 | John Elway's Caddy | 83.34 | 67.14 | -16.20 |
+| 1 | Qadry Ismail's Womb | 60.21 | 41.56 | -18.65 |
+| 1 | Aqib Talib's Starboard | 67.80 | 56.90 | -10.90 |
+| 1 | lane's johnson's fluffer | 102.72 | 85.12 | -17.60 |
+| 1 | Naber's Brown Goat | 73.84 | 48.64 | -25.20 |
+| 1 | ChrisSnee's Father-in-law | 88.84 | 79.74 | -9.10 |
+| 1 | Russini's Side Piece | 89.87 | 58.22 | -31.65 |
+| 1 | Frank Gore's Spike Coach | 97.90 | 82.20 | -15.70 |
+| 1 | Max's team | 62.01 | 43.26 | -18.75 |
+| 1 | TB12's Never Around | 83.30 | 45.20 | -38.10 |
+| 1 | George Pickens' Worms | 81.56 | 72.66 | -8.90 |
+| 2 | Culpepper's Love Boat | 82.70 | 60.40 | -22.30 |
+| 2 | Jaxson Dart's ReachAround | 89.60 | 61.40 | -28.20 |
+| 2 | Ray Rice's elevator pitch | 86.13 | 64.33 | -21.80 |
+| 2 | Tom Brady's Ladies | 92.48 | 58.88 | -33.60 |
+| 2 | Jeff Garcia's Door Step | 86.72 | 51.42 | -35.30 |
+| 2 | Ladanians cousin | 85.23 | 37.48 | -47.75 |
+| 2 | McNabb's Camp Crush | 91.18 | 69.88 | -21.30 |
+| 2 | Baker's Wife's Husband | 48.89 | 32.74 | -16.15 |
+| 2 | John Elway's Caddy | 128.88 | 64.38 | -64.50 |
+| 2 | Aqib Talib's Starboard | 66.28 | 64.68 | -1.60 |
+| 2 | lane's johnson's fluffer | 92.62 | 48.12 | -44.50 |
+| 2 | Naber's Brown Goat | 68.10 | 48.10 | -20.00 |
+| 2 | ChrisSnee's Father-in-law | 82.13 | 56.43 | -25.70 |
+| 2 | Russini's Side Piece | 95.61 | 40.06 | -55.55 |
+| 2 | Frank Gore's Spike Coach | 64.81 | 21.76 | -43.05 |
+| 2 | Max's team | 46.47 | 23.32 | -23.15 |
+| 2 | TB12's Never Around | 122.26 | 54.36 | -67.90 |
+| 2 | George Pickens' Worms | 107.30 | 65.60 | -41.70 |
+| 3 | Culpepper's Love Boat | 88.03 | 64.98 | -23.05 |
+| 3 | Jaxson Dart's ReachAround | 117.41 | 74.26 | -43.15 |
+| 3 | Ray Rice's elevator pitch | 108.84 | 59.74 | -49.10 |
+| 3 | Tom Brady's Ladies | 102.26 | 85.26 | -17.00 |
+| 3 | Jeff Garcia's Door Step | 92.06 | 46.36 | -45.70 |
+| 3 | Ladanians cousin | 79.53 | 47.18 | -32.35 |
+| 3 | McNabb's Camp Crush | 93.30 | 79.00 | -14.30 |
+| 3 | Baker's Wife's Husband | 63.67 | 39.57 | -24.10 |
+| 3 | John Elway's Caddy | 111.94 | 48.04 | -63.90 |
+| 3 | Aqib Talib's Starboard | 80.03 | 66.63 | -13.40 |
+| 3 | lane's johnson's fluffer | 60.16 | 39.96 | -20.20 |
+| 3 | Naber's Brown Goat | 78.35 | 27.80 | -50.55 |
+| 3 | ChrisSnee's Father-in-law | 108.84 | 90.74 | -18.10 |
+| 3 | Russini's Side Piece | 79.33 | 33.32 | -46.01 |
+| 3 | Frank Gore's Spike Coach | 71.28 | 60.18 | -11.10 |
+| 3 | TB12's Never Around | 109.39 | 48.24 | -61.15 |
+| 3 | George Pickens' Worms | 104.19 | 73.64 | -30.55 |
+| 4 | Culpepper's Love Boat | 102.21 | 69.96 | -32.25 |
+| 4 | Jaxson Dart's ReachAround | 118.22 | 74.22 | -44.00 |
+| 4 | Ray Rice's elevator pitch | 102.15 | 68.90 | -33.25 |
+| 4 | Tom Brady's Ladies | 139.98 | 84.98 | -55.00 |
+| 4 | Jeff Garcia's Door Step | 81.42 | 39.92 | -41.50 |
+| 4 | Ladanians cousin | 133.62 | 83.32 | -50.30 |
+| 4 | McNabb's Camp Crush | 78.54 | 54.39 | -24.15 |
+| 4 | Baker's Wife's Husband | 152.28 | 101.88 | -50.40 |
+| 4 | John Elway's Caddy | 121.18 | 96.48 | -24.70 |
+| 4 | Aqib Talib's Starboard | 92.32 | 59.32 | -33.00 |
+| 4 | Naber's Brown Goat | 119.64 | 64.89 | -54.75 |
+| 4 | ChrisSnee's Father-in-law | 72.06 | 60.96 | -11.10 |
+| 4 | Russini's Side Piece | 78.77 | 47.22 | -31.55 |
+| 4 | Frank Gore's Spike Coach | 124.73 | 56.88 | -67.85 |
+| 4 | TB12's Never Around | 81.10 | 52.15 | -28.95 |
+| 4 | George Pickens' Worms | 73.48 | 63.08 | -10.40 |
+| 5 | Culpepper's Love Boat | 151.63 | 100.38 | -51.25 |
+| 5 | Jaxson Dart's ReachAround | 64.95 | 30.95 | -34.00 |
+| 5 | Ray Rice's elevator pitch | 123.39 | 91.84 | -31.55 |
+| 5 | Tom Brady's Ladies | 90.79 | 69.44 | -21.35 |
+| 5 | Jeff Garcia's Door Step | 91.95 | 60.80 | -31.15 |
+| 5 | Ladanians cousin | 83.25 | 56.40 | -26.85 |
+| 5 | McNabb's Camp Crush | 133.69 | 69.74 | -63.95 |
+| 5 | Baker's Wife's Husband | 84.21 | 54.06 | -30.15 |
+| 5 | John Elway's Caddy | 123.86 | 56.56 | -67.30 |
+| 5 | Aqib Talib's Starboard | 127.41 | 77.46 | -49.95 |
+| 5 | Naber's Brown Goat | 74.97 | 40.07 | -34.90 |
+| 5 | Russini's Side Piece | 91.95 | 40.90 | -51.05 |
+| 5 | Frank Gore's Spike Coach | 81.39 | 44.94 | -36.45 |
+| 5 | TB12's Never Around | 86.84 | 45.19 | -41.65 |
+| 5 | George Pickens' Worms | 103.50 | 79.90 | -23.60 |
+| 6 | Culpepper's Love Boat | 144.04 | 103.54 | -40.50 |
+| 6 | Ray Rice's elevator pitch | 59.78 | 38.38 | -21.40 |
+| 6 | Tom Brady's Ladies | 99.15 | 72.20 | -26.95 |
+| 6 | Jeff Garcia's Door Step | 70.60 | 59.25 | -11.35 |
+| 6 | Ladanians cousin | 88.62 | 60.22 | -28.40 |
+| 6 | McNabb's Camp Crush | 121.66 | 97.56 | -24.10 |
+| 6 | Baker's Wife's Husband | 95.05 | 65.70 | -29.35 |
+| 6 | John Elway's Caddy | 95.34 | 70.04 | -25.30 |
+| 6 | Aqib Talib's Starboard | 69.41 | 49.56 | -19.85 |
+| 6 | Naber's Brown Goat | 62.12 | 37.62 | -24.50 |
+| 6 | Russini's Side Piece | 97.63 | 63.13 | -34.50 |
+| 6 | Frank Gore's Spike Coach | 165.44 | 129.39 | -36.05 |
+| 6 | TB12's Never Around | 83.87 | 64.17 | -19.70 |
+| 6 | George Pickens' Worms | 93.47 | 59.22 | -34.25 |
+| 7 | Culpepper's Love Boat | 83.47 | 49.72 | -33.75 |
+| 7 | Tom Brady's Ladies | 124.24 | 114.19 | -10.05 |
+| 7 | Jeff Garcia's Door Step | 109.72 | 80.87 | -28.85 |
+| 7 | Ladanians cousin | 111.48 | 92.98 | -18.50 |
+| 7 | McNabb's Camp Crush | 109.72 | 69.12 | -40.60 |
+| 7 | Baker's Wife's Husband | 102.82 | 65.52 | -37.30 |
+| 7 | John Elway's Caddy | 126.31 | 97.16 | -29.15 |
+| 7 | Aqib Talib's Starboard | 141.02 | 103.92 | -37.10 |
+| 7 | Naber's Brown Goat | 63.08 | 42.68 | -20.40 |
+| 7 | Russini's Side Piece | 104.85 | 65.70 | -39.15 |
+| 7 | Frank Gore's Spike Coach | 137.93 | 118.23 | -19.70 |
+| 7 | TB12's Never Around | 107.73 | 105.58 | -2.15 |
+| 7 | George Pickens' Worms | 112.88 | 77.88 | -35.00 |
+| 8 | Culpepper's Love Boat | 110.22 | 84.41 | -25.81 |
+| 8 | Tom Brady's Ladies | 106.10 | 76.81 | -29.29 |
+| 8 | Jeff Garcia's Door Step | 109.91 | 93.61 | -16.30 |
+| 8 | Ladanians cousin | 191.82 | 120.33 | -71.49 |
+| 8 | McNabb's Camp Crush | 132.34 | 71.46 | -60.88 |
+| 8 | Baker's Wife's Husband | 106.46 | 67.38 | -39.08 |
+| 8 | John Elway's Caddy | 129.70 | 92.62 | -37.08 |
+| 8 | Aqib Talib's Starboard | 154.24 | 94.00 | -60.24 |
+| 8 | Russini's Side Piece | 95.81 | 57.68 | -38.13 |
+| 8 | Frank Gore's Spike Coach | 123.80 | 69.70 | -54.10 |
+| 8 | TB12's Never Around | 141.28 | 103.55 | -37.73 |
+| 8 | George Pickens' Worms | 121.30 | 69.70 | -51.60 |
+| 9 | Culpepper's Love Boat | 77.90 | 58.42 | -19.48 |
+| 9 | Jeff Garcia's Door Step | 108.99 | 62.66 | -46.33 |
+| 9 | Ladanians cousin | 113.72 | 74.44 | -39.28 |
+| 9 | McNabb's Camp Crush | 127.23 | 94.93 | -32.30 |
+| 9 | Baker's Wife's Husband | 108.37 | 54.96 | -53.41 |
+| 9 | John Elway's Caddy | 147.84 | 85.48 | -62.36 |
+| 9 | Aqib Talib's Starboard | 163.30 | 113.98 | -49.32 |
+| 9 | Frank Gore's Spike Coach | 167.83 | 117.13 | -50.70 |
+| 9 | TB12's Never Around | 129.26 | 97.85 | -31.41 |
+| 9 | George Pickens' Worms | 101.46 | 67.31 | -34.15 |
+| 10 | Jeff Garcia's Door Step | 108.40 | 100.30 | -8.10 |
+| 10 | Ladanians cousin | 195.73 | 160.31 | -35.42 |
+| 10 | McNabb's Camp Crush | 182.35 | 159.93 | -22.42 |
+| 10 | Baker's Wife's Husband | 161.43 | 143.31 | -18.12 |
+| 10 | John Elway's Caddy | 112.04 | 90.60 | -21.44 |
+| 10 | Aqib Talib's Starboard | 144.71 | 131.91 | -12.80 |
+| 10 | Frank Gore's Spike Coach | 168.55 | 162.63 | -5.92 |
+| 10 | TB12's Never Around | 169.25 | 146.87 | -22.38 |
+| 10 | George Pickens' Worms | 161.74 | 146.12 | -15.62 |
+| 11 | Ladanians cousin | 213.21 | 188.25 | -24.96 |
+| 11 | McNabb's Camp Crush | 126.29 | 105.93 | -20.36 |
+| 11 | Baker's Wife's Husband | 166.35 | 148.29 | -18.06 |
+| 11 | John Elway's Caddy | 100.71 | 92.31 | -8.40 |
+| 11 | Aqib Talib's Starboard | 126.51 | 112.35 | -14.16 |
+| 11 | Frank Gore's Spike Coach | 164.96 | 142.74 | -22.22 |
+| 11 | George Pickens' Worms | 118.64 | 102.66 | -15.98 |
+| 12 | Ladanians cousin | 207.44 | 200.28 | -7.16 |
+| 12 | McNabb's Camp Crush | 208.56 | 191.74 | -16.82 |
+| 12 | Baker's Wife's Husband | 149.17 | 135.55 | -13.62 |
+| 12 | Aqib Talib's Starboard | 137.58 | 123.14 | -14.44 |
+| 12 | Frank Gore's Spike Coach | 157.95 | 154.49 | -3.46 |
+| 12 | George Pickens' Worms | 181.59 | 164.55 | -17.04 |
+| 13 | Ladanians cousin | 188.97 | 177.73 | -11.24 |
+| 13 | McNabb's Camp Crush | 151.53 | 136.21 | -15.32 |
+| 13 | Baker's Wife's Husband | 172.83 | 143.51 | -29.32 |
+| 13 | Frank Gore's Spike Coach | 178.58 | 156.16 | -22.42 |
+| 13 | George Pickens' Worms | 153.66 | 147.38 | -6.28 |
